@@ -89,7 +89,7 @@ $ sonarqube-scanner
 
 ```java
  🕶️ Currently: Manifesting zero merge conflicts.
- 🧩 Architecture: Coupled tightly, deployed lightly.
+ 🧩 Architecture: Event-driven chaos architecture.
  📊 Vibe Check: My code works, but I honestly don't know why.
 ```
 
