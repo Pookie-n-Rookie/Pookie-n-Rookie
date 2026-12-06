@@ -88,7 +88,7 @@ $ sonarqube-scanner
 <br>
 
 ```java
- 🕶️ Currently: Pushing straight to main because I like to live dangerously.
+ 🕶️ Currently: Debugging my sleep schedule. No cap.
  🧩 Architecture: If it compiles, it's an architecture.
  📊 Vibe Check: Code quality: A+ | Mental stability: 404 Not Found.
 ```
