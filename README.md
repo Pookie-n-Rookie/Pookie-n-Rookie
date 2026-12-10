@@ -88,7 +88,7 @@ $ sonarqube-scanner
 <br>
 
 ```java
- 🕶️ Currently: Let him cook (I am burning the AWS servers down).
+ 🕶️ Currently: Manifesting zero merge conflicts.
  🧩 Architecture: Scaling horizontally until my bank account vertically crashes.
  📊 Vibe Check: My code works, but I honestly don't know why.
 ```
