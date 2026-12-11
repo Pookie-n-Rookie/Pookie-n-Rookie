@@ -89,7 +89,7 @@ $ sonarqube-scanner
 
 ```java
  🕶️ Currently: Let him cook (I am burning the AWS servers down).
- 🧩 Architecture: If it compiles, it's an architecture.
+ 🧩 Architecture: Microservices separated by logic, united by APIs.
  📊 Vibe Check: Code quality: A+ | Mental stability: 404 Not Found.
 ```
 
