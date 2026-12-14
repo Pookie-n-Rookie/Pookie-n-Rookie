@@ -88,7 +88,7 @@ $ sonarqube-scanner
 <br>
 
 ```java
- 🕶️ Currently: Manifesting zero merge conflicts.
+ 🕶️ Currently: Refactoring my life choices (O(n!) complexity).
  🧩 Architecture: Microservices separated by logic, united by APIs.
  📊 Vibe Check: 1 bug fixed, 99 new ones created.
 ```
