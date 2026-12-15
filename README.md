@@ -89,7 +89,7 @@ $ sonarqube-scanner
 
 ```java
  🕶️ Currently: Pushing straight to main because I like to live dangerously.
- 🧩 Architecture: Microservices separated by logic, united by APIs.
+ 🧩 Architecture: If it compiles, it's an architecture.
  📊 Vibe Check: 1 bug fixed, 99 new ones created.
 ```
 
