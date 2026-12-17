@@ -88,7 +88,7 @@ $ sonarqube-scanner
 <br>
 
 ```java
- 🕶️ Currently: Writing code that even I won't understand tomorrow.
+ 🕶️ Currently: Let him cook (I am burning the AWS servers down).
  🧩 Architecture: If it compiles, it's an architecture.
  📊 Vibe Check: 1 bug fixed, 99 new ones created.
 ```
