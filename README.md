@@ -89,7 +89,7 @@ $ sonarqube-scanner
 
 ```java
  🕶️ Currently: Manifesting zero merge conflicts.
- 🧩 Architecture: Coupled tightly, deployed lightly.
+ 🧩 Architecture: Microservices separated by logic, united by APIs.
  📊 Vibe Check: 1 bug fixed, 99 new ones created.
 ```
 
