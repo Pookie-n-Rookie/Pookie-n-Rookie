@@ -89,7 +89,7 @@ $ sonarqube-scanner
 
 ```java
  🕶️ Currently: Pushing straight to main because I like to live dangerously.
- 🧩 Architecture: If it compiles, it's an architecture.
+ 🧩 Architecture: Event-driven chaos architecture.
  📊 Vibe Check: Powered by sheer panic and caffeine.
 ```
 
