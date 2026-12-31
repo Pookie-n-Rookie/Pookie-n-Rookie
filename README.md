@@ -88,7 +88,7 @@ $ sonarqube-scanner
 <br>
 
 ```java
- 🕶️ Currently: Architecting systems and writing prompts that actually convert.
+ 🕶️ Currently: Writing code that even I won't understand tomorrow.
  🧩 Architecture: If it compiles, it's an architecture.
  📊 Vibe Check: Powered by sheer panic and caffeine.
 ```
